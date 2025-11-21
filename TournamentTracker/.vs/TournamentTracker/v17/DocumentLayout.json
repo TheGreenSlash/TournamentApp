@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerui\\tournamentdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\tournamentdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerui\\tournamentviewerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\tournamentviewerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerui\\tournamentviewerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\tournamentviewerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A96BCA2-9603-4A96-BBA4-EF00BC704B35}|TrackerLibrary\\TrackerLibrary.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerlibrary\\dataacess\\sqlconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A96BCA2-9603-4A96-BBA4-EF00BC704B35}|TrackerLibrary\\TrackerLibrary.csproj|solutionrelative:trackerlibrary\\dataacess\\sqlconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerui\\tournamentdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\tournamentdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\trackerui\\createteamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\createteamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\trackerui\\createteamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\createteamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|c:\\users\\dell\\documents\\tournamenttracker\\tournamenttracker\\trackerui\\createprizeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FFD09DC-A11A-4E4E-8CFD-47FC15DE93D7}|TrackerUI\\TrackerUI.csproj|solutionrelative:trackerui\\createprizeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SqlConnector.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerLibrary\\DataAcess\\SqlConnector.cs",
+              "RelativeDocumentMoniker": "TrackerLibrary\\DataAcess\\SqlConnector.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerLibrary\\DataAcess\\SqlConnector.cs",
+              "RelativeToolTip": "TrackerLibrary\\DataAcess\\SqlConnector.cs",
+              "ViewState": "AQIAALoAAAAAAAAAAAAkwMcAAABXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:42:33.731Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TournamentViewerForm.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentViewerForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\TournamentViewerForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentViewerForm.cs*",
+              "RelativeToolTip": "TrackerUI\\TournamentViewerForm.cs*",
+              "ViewState": "AQIAABEAAAAAAAAAAAAQwCkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:45:17.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TournamentViewerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentViewerForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\TournamentViewerForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentViewerForm.cs [Design]*",
+              "RelativeToolTip": "TrackerUI\\TournamentViewerForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:45:08.597Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TournamentDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentDashboardForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\TournamentDashboardForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentDashboardForm.cs",
+              "RelativeToolTip": "TrackerUI\\TournamentDashboardForm.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAxwBwAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:16:53.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TournamentDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentDashboardForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\TournamentDashboardForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\TournamentDashboardForm.cs [Design]",
+              "RelativeToolTip": "TrackerUI\\TournamentDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T11:16:37.884Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\Program.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\Program.cs",
+              "RelativeToolTip": "TrackerUI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:44:07.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateTeamForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\CreateTeamForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\CreateTeamForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\CreateTeamForm.cs [Design]",
+              "RelativeToolTip": "TrackerUI\\CreateTeamForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:19:46.932Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateTeamForm.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\CreateTeamForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\CreateTeamForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\CreateTeamForm.cs",
+              "RelativeToolTip": "TrackerUI\\CreateTeamForm.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAmwCsAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:20:00.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreatePrizeForm.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\CreatePrizeForm.cs",
+              "RelativeDocumentMoniker": "TrackerUI\\CreatePrizeForm.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\TournamentTracker\\TournamentTracker\\TrackerUI\\CreatePrizeForm.cs",
+              "RelativeToolTip": "TrackerUI\\CreatePrizeForm.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAiwCcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:21:15.363Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
